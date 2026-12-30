@@ -1,0 +1,121 @@
+family_code,person_id,district,state,annual_income_inr,family_size,dependents_count,elderly_dependents,annual_medical_expenses_inr,has_disability,disability_severity,employment_status,housing_condition,sanitation_access,documents_verified,nayana_score,vulnerability_category
+FAM-0001,PER-2026-00001,Central Delhi,Delhi,84000.0,6,4,1,34000.0,1,moderate,daily_wage,kutcha,0,1,80.11,Very High Vulnerability
+FAM-0002,PER-2026-00002,Pune,Maharashtra,116000.0,6,0,0,1700.0,1,severe,daily_wage,pucca_rented,1,1,50.18,Moderate Vulnerability
+FAM-0003,PER-2026-00003,Varanasi,Uttar Pradesh,117000.0,6,2,0,10200.0,0,none,informal,semi_pucca,1,1,48.09,Moderate Vulnerability
+FAM-0004,PER-2026-00004,Central Delhi,Delhi,67000.0,8,0,0,6200.0,0,none,unemployed,pucca_owned,1,1,47.09,Moderate Vulnerability
+FAM-0005,PER-2026-00005,Pune,Maharashtra,185000.0,2,0,0,29900.0,0,none,salaried_low,semi_pucca,1,0,34.86,Lower Vulnerability
+FAM-0006,PER-2026-00006,Varanasi,Uttar Pradesh,139000.0,3,2,1,5500.0,1,severe,informal,semi_pucca,1,1,54.92,Moderate Vulnerability
+FAM-0007,PER-2026-00007,Central Delhi,Delhi,132000.0,8,0,0,2300.0,0,none,informal,kutcha,0,0,44.79,Moderate Vulnerability
+FAM-0008,PER-2026-00008,Pune,Maharashtra,91000.0,7,3,0,21700.0,0,none,daily_wage,pucca_rented,1,1,59.75,Moderate Vulnerability
+FAM-0009,PER-2026-00009,Varanasi,Uttar Pradesh,189000.0,3,2,1,5800.0,0,none,salaried_low,semi_pucca,1,1,38.83,Lower Vulnerability
+FAM-0010,PER-2026-00010,Central Delhi,Delhi,97000.0,4,0,0,27800.0,0,none,daily_wage,semi_pucca,1,1,54.8,Moderate Vulnerability
+FAM-0011,PER-2026-00011,Pune,Maharashtra,343000.0,6,1,0,28500.0,0,none,salaried_stable,pucca_owned,1,1,26.55,Lower Vulnerability
+FAM-0012,PER-2026-00012,Varanasi,Uttar Pradesh,121000.0,2,1,1,1800.0,0,none,seasonal,pucca_rented,1,0,40.25,Moderate Vulnerability
+FAM-0013,PER-2026-00013,Central Delhi,Delhi,397000.0,2,0,0,79900.0,1,severe,salaried_stable,kutcha,1,1,41.34,Moderate Vulnerability
+FAM-0014,PER-2026-00014,Pune,Maharashtra,188000.0,5,2,1,58400.0,1,moderate,informal,pucca_rented,1,1,64.56,High Vulnerability
+FAM-0015,PER-2026-00015,Varanasi,Uttar Pradesh,112000.0,3,0,0,33400.0,1,severe,daily_wage,kutcha,0,1,67.44,High Vulnerability
+FAM-0016,PER-2026-00016,Central Delhi,Delhi,185000.0,2,1,1,52800.0,0,none,salaried_low,pucca_rented,1,1,46.92,Moderate Vulnerability
+FAM-0017,PER-2026-00017,Pune,Maharashtra,49000.0,8,1,0,14800.0,0,none,unemployed,semi_pucca,1,1,62.91,High Vulnerability
+FAM-0018,PER-2026-00018,Varanasi,Uttar Pradesh,265000.0,8,1,0,2500.0,0,none,salaried_low,kutcha,1,1,36.98,Lower Vulnerability
+FAM-0019,PER-2026-00019,Central Delhi,Delhi,90000.0,8,7,1,58700.0,0,none,daily_wage,homeless,1,1,80.73,Very High Vulnerability
+FAM-0020,PER-2026-00020,Pune,Maharashtra,107000.0,6,0,0,1700.0,0,none,daily_wage,pucca_owned,1,0,38.61,Lower Vulnerability
+FAM-0021,PER-2026-00021,Varanasi,Uttar Pradesh,325000.0,6,0,0,46700.0,0,none,salaried_stable,kutcha,0,1,37.84,Lower Vulnerability
+FAM-0022,PER-2026-00022,Central Delhi,Delhi,83000.0,7,2,0,24200.0,0,none,seasonal,pucca_owned,1,1,56.7,Moderate Vulnerability
+FAM-0023,PER-2026-00023,Pune,Maharashtra,429000.0,6,0,0,16800.0,1,moderate,salaried_stable,homeless,1,0,32.86,Lower Vulnerability
+FAM-0024,PER-2026-00024,Varanasi,Uttar Pradesh,95000.0,8,0,0,6100.0,1,mild,seasonal,semi_pucca,1,0,50.16,Moderate Vulnerability
+FAM-0025,PER-2026-00025,Central Delhi,Delhi,117000.0,8,4,2,61800.0,0,none,daily_wage,semi_pucca,1,1,72.82,High Vulnerability
+FAM-0026,PER-2026-00026,Pune,Maharashtra,34000.0,4,1,1,55900.0,1,severe,unemployed,semi_pucca,1,0,77.82,High Vulnerability
+FAM-0027,PER-2026-00027,Varanasi,Uttar Pradesh,103000.0,4,2,0,35500.0,0,none,informal,kutcha,0,0,63.28,High Vulnerability
+FAM-0028,PER-2026-00028,Central Delhi,Delhi,133000.0,8,2,1,1800.0,0,none,daily_wage,pucca_owned,1,0,44.4,Moderate Vulnerability
+FAM-0029,PER-2026-00029,Pune,Maharashtra,195000.0,8,1,1,,1,moderate,salaried_low,pucca_rented,1,1,48.02,Moderate Vulnerability
+FAM-0030,PER-2026-00030,Varanasi,Uttar Pradesh,91000.0,4,0,0,42100.0,0,none,daily_wage,pucca_rented,1,0,55.41,Moderate Vulnerability
+FAM-0031,PER-2026-00031,Central Delhi,Delhi,79000.0,2,1,1,38900.0,0,none,daily_wage,pucca_owned,1,1,56.95,Moderate Vulnerability
+FAM-0032,PER-2026-00032,Pune,Maharashtra,55000.0,8,3,1,45700.0,0,none,daily_wage,pucca_rented,1,1,67.92,High Vulnerability
+FAM-0033,PER-2026-00033,Varanasi,Uttar Pradesh,130000.0,5,2,1,25700.0,1,severe,informal,semi_pucca,1,0,64.02,High Vulnerability
+FAM-0034,PER-2026-00034,Central Delhi,Delhi,95000.0,3,1,1,66700.0,0,none,seasonal,pucca_owned,1,1,58.74,Moderate Vulnerability
+FAM-0035,PER-2026-00035,Pune,Maharashtra,101000.0,7,4,1,5900.0,0,none,daily_wage,kutcha,1,1,59.11,Moderate Vulnerability
+FAM-0036,PER-2026-00036,Varanasi,Uttar Pradesh,68000.0,8,1,1,62600.0,0,none,unemployed,pucca_owned,1,1,65.08,High Vulnerability
+FAM-0037,PER-2026-00037,Central Delhi,Delhi,210000.0,2,1,0,10500.0,0,none,informal,pucca_owned,1,1,31.04,Lower Vulnerability
+FAM-0038,PER-2026-00038,Pune,Maharashtra,137000.0,6,4,1,71200.0,0,none,seasonal,pucca_rented,1,1,68.71,High Vulnerability
+FAM-0039,PER-2026-00039,Varanasi,Uttar Pradesh,159000.0,5,2,0,27800.0,0,none,seasonal,kutcha,1,1,56.31,Moderate Vulnerability
+FAM-0040,PER-2026-00040,Central Delhi,Delhi,67000.0,3,1,0,14000.0,0,none,daily_wage,semi_pucca,1,1,54.47,Moderate Vulnerability
+FAM-0041,PER-2026-00041,Pune,Maharashtra,260000.0,7,0,0,55400.0,0,none,salaried_low,semi_pucca,1,1,45.38,Moderate Vulnerability
+FAM-0042,PER-2026-00042,Varanasi,Uttar Pradesh,152000.0,3,1,0,24600.0,1,moderate,seasonal,pucca_rented,1,1,53.18,Moderate Vulnerability
+FAM-0043,PER-2026-00043,Central Delhi,Delhi,408000.0,5,4,2,1800.0,0,none,salaried_stable,pucca_owned,1,0,26.65,Lower Vulnerability
+FAM-0044,PER-2026-00044,Pune,Maharashtra,84000.0,8,6,1,49400.0,1,mild,daily_wage,kutcha,1,1,81.25,Very High Vulnerability
+FAM-0045,PER-2026-00045,Varanasi,Uttar Pradesh,180000.0,8,0,0,19000.0,0,none,informal,pucca_rented,1,1,42.31,Moderate Vulnerability
+FAM-0046,PER-2026-00046,Central Delhi,Delhi,102000.0,6,4,2,5800.0,1,moderate,seasonal,kutcha,0,1,66.99,High Vulnerability
+FAM-0047,PER-2026-00047,Pune,Maharashtra,506000.0,3,0,0,5600.0,0,none,salaried_stable,semi_pucca,1,1,11.0,Lower Vulnerability
+FAM-0048,PER-2026-00048,Varanasi,Uttar Pradesh,216000.0,4,0,0,2400.0,0,none,salaried_low,semi_pucca,1,1,29.26,Lower Vulnerability
+FAM-0049,PER-2026-00049,Central Delhi,Delhi,191000.0,7,2,2,67300.0,0,none,informal,semi_pucca,1,1,63.05,High Vulnerability
+FAM-0050,PER-2026-00050,Pune,Maharashtra,275000.0,3,1,1,32700.0,0,none,salaried_low,kutcha,0,1,40.88,Moderate Vulnerability
+FAM-0051,PER-2026-00051,Varanasi,Uttar Pradesh,134000.0,6,0,0,4700.0,0,none,daily_wage,semi_pucca,1,1,42.97,Moderate Vulnerability
+FAM-0052,PER-2026-00052,Central Delhi,Delhi,94000.0,5,1,1,39500.0,0,none,seasonal,homeless,0,1,64.97,High Vulnerability
+FAM-0053,PER-2026-00053,Pune,Maharashtra,87000.0,7,1,1,5700.0,0,none,seasonal,semi_pucca,1,1,49.31,Moderate Vulnerability
+FAM-0054,PER-2026-00054,Varanasi,Uttar Pradesh,172000.0,6,4,1,5900.0,0,none,seasonal,pucca_rented,1,1,49.26,Moderate Vulnerability
+FAM-0055,PER-2026-00055,Central Delhi,Delhi,45000.0,3,2,1,6000.0,0,none,unemployed,kutcha,0,1,62.93,High Vulnerability
+FAM-0056,PER-2026-00056,Pune,Maharashtra,65000.0,2,1,1,5400.0,0,none,daily_wage,pucca_owned,1,1,45.67,Moderate Vulnerability
+FAM-0057,PER-2026-00057,Varanasi,Uttar Pradesh,64000.0,5,4,2,18600.0,0,none,unemployed,kutcha,1,1,74.39,High Vulnerability
+FAM-0058,PER-2026-00058,Central Delhi,Delhi,32000.0,8,3,2,,1,mild,unemployed,pucca_owned,1,1,62.52,High Vulnerability
+FAM-0059,PER-2026-00059,Pune,Maharashtra,114000.0,2,0,0,27100.0,0,none,seasonal,pucca_rented,1,1,45.53,Moderate Vulnerability
+FAM-0060,PER-2026-00060,Varanasi,Uttar Pradesh,114000.0,2,0,0,28300.0,1,mild,informal,pucca_rented,1,0,47.92,Moderate Vulnerability
+FAM-0061,PER-2026-00061,Central Delhi,Delhi,74000.0,4,3,1,5400.0,0,none,unemployed,pucca_rented,1,1,55.82,Moderate Vulnerability
+FAM-0062,PER-2026-00062,Pune,Maharashtra,84000.0,6,4,0,25900.0,0,none,unemployed,pucca_owned,1,1,64.62,High Vulnerability
+FAM-0063,PER-2026-00063,Varanasi,Uttar Pradesh,420000.0,7,6,1,5200.0,0,none,salaried_stable,kutcha,0,1,38.61,Lower Vulnerability
+FAM-0064,PER-2026-00064,Central Delhi,Delhi,195000.0,2,1,0,36100.0,1,moderate,informal,semi_pucca,1,0,51.48,Moderate Vulnerability
+FAM-0065,PER-2026-00065,Pune,Maharashtra,145000.0,3,2,1,71500.0,0,none,informal,semi_pucca,1,1,62.84,High Vulnerability
+FAM-0066,PER-2026-00066,Varanasi,Uttar Pradesh,74000.0,7,4,0,8800.0,1,moderate,seasonal,pucca_rented,1,1,62.32,High Vulnerability
+FAM-0067,PER-2026-00067,Central Delhi,Delhi,220000.0,4,2,1,80700.0,0,none,informal,kutcha,1,1,62.31,High Vulnerability
+FAM-0068,PER-2026-00068,Pune,Maharashtra,95000.0,8,6,1,28300.0,0,none,informal,kutcha,0,1,72.26,High Vulnerability
+FAM-0069,PER-2026-00069,Varanasi,Uttar Pradesh,223000.0,4,3,1,45500.0,0,none,salaried_low,semi_pucca,1,1,52.14,Moderate Vulnerability
+FAM-0070,PER-2026-00070,Central Delhi,Delhi,203000.0,5,1,1,1800.0,0,none,informal,pucca_rented,1,1,36.5,Lower Vulnerability
+FAM-0071,PER-2026-00071,Pune,Maharashtra,26000.0,3,1,0,5200.0,0,none,unemployed,pucca_owned,1,1,52.82,Moderate Vulnerability
+FAM-0072,PER-2026-00072,Varanasi,Uttar Pradesh,72000.0,6,3,1,77900.0,1,mild,unemployed,semi_pucca,1,1,77.82,High Vulnerability
+FAM-0073,PER-2026-00073,Central Delhi,Delhi,78000.0,7,6,0,59600.0,0,none,unemployed,pucca_owned,1,1,72.55,High Vulnerability
+FAM-0074,PER-2026-00074,Pune,Maharashtra,68000.0,6,3,2,8300.0,1,moderate,daily_wage,semi_pucca,1,1,65.76,High Vulnerability
+FAM-0075,PER-2026-00075,Varanasi,Uttar Pradesh,78000.0,4,0,0,26900.0,1,moderate,daily_wage,semi_pucca,1,0,62.89,High Vulnerability
+FAM-0076,PER-2026-00076,Central Delhi,Delhi,129000.0,5,3,0,16000.0,0,none,informal,semi_pucca,1,1,52.02,Moderate Vulnerability
+FAM-0077,PER-2026-00077,Pune,Maharashtra,346000.0,6,5,2,2400.0,0,none,salaried_stable,pucca_rented,1,0,34.7,Lower Vulnerability
+FAM-0078,PER-2026-00078,Varanasi,Uttar Pradesh,206000.0,7,1,1,9900.0,0,none,salaried_low,pucca_rented,1,1,37.06,Lower Vulnerability
+FAM-0079,PER-2026-00079,Central Delhi,Delhi,128000.0,7,3,0,14400.0,0,none,informal,kutcha,1,1,54.73,Moderate Vulnerability
+FAM-0080,PER-2026-00080,Pune,Maharashtra,98000.0,8,4,2,44500.0,0,none,daily_wage,pucca_owned,1,1,66.94,High Vulnerability
+FAM-0081,PER-2026-00081,Varanasi,Uttar Pradesh,287000.0,8,5,0,44500.0,0,none,salaried_low,pucca_rented,1,1,49.94,Moderate Vulnerability
+FAM-0082,PER-2026-00082,Central Delhi,Delhi,174000.0,3,1,0,46200.0,1,mild,salaried_low,pucca_owned,1,1,47.73,Moderate Vulnerability
+FAM-0083,PER-2026-00083,Pune,Maharashtra,68000.0,2,1,1,4400.0,0,none,daily_wage,semi_pucca,1,1,49.07,Moderate Vulnerability
+FAM-0084,PER-2026-00084,Varanasi,Uttar Pradesh,410000.0,6,5,2,10800.0,0,none,salaried_stable,pucca_rented,1,0,33.82,Lower Vulnerability
+FAM-0085,PER-2026-00085,Central Delhi,Delhi,76000.0,4,0,0,33200.0,0,none,daily_wage,semi_pucca,1,0,56.99,Moderate Vulnerability
+FAM-0086,PER-2026-00086,Pune,Maharashtra,70000.0,2,0,0,19900.0,0,none,unemployed,kutcha,0,0,58.31,Moderate Vulnerability
+FAM-0087,PER-2026-00087,Varanasi,Uttar Pradesh,85000.0,3,2,0,,1,mild,daily_wage,pucca_owned,1,1,53.34,Moderate Vulnerability
+FAM-0088,PER-2026-00088,Central Delhi,Delhi,80000.0,6,2,0,8600.0,1,moderate,unemployed,semi_pucca,1,1,61.92,High Vulnerability
+FAM-0089,PER-2026-00089,Pune,Maharashtra,128000.0,5,4,0,2300.0,0,none,seasonal,semi_pucca,1,1,51.07,Moderate Vulnerability
+FAM-0090,PER-2026-00090,Varanasi,Uttar Pradesh,395000.0,5,3,2,5200.0,0,none,salaried_stable,kutcha,0,1,33.69,Lower Vulnerability
+FAM-0091,PER-2026-00091,Central Delhi,Delhi,132000.0,6,4,1,68400.0,0,none,informal,semi_pucca,1,0,68.69,High Vulnerability
+FAM-0092,PER-2026-00092,Pune,Maharashtra,190000.0,3,1,1,16200.0,0,none,informal,pucca_rented,1,1,39.66,Lower Vulnerability
+FAM-0093,PER-2026-00093,Varanasi,Uttar Pradesh,103000.0,3,2,1,4400.0,1,moderate,seasonal,pucca_rented,1,1,54.03,Moderate Vulnerability
+FAM-0094,PER-2026-00094,Central Delhi,Delhi,441000.0,5,2,2,62300.0,0,none,salaried_stable,semi_pucca,1,0,36.92,Lower Vulnerability
+FAM-0095,PER-2026-00095,Pune,Maharashtra,36000.0,5,1,0,45100.0,0,none,unemployed,semi_pucca,1,1,65.86,High Vulnerability
+FAM-0096,PER-2026-00096,Varanasi,Uttar Pradesh,266000.0,6,5,2,2200.0,0,none,salaried_low,pucca_owned,1,1,39.71,Lower Vulnerability
+FAM-0097,PER-2026-00097,Central Delhi,Delhi,324000.0,3,2,2,45600.0,0,none,salaried_stable,semi_pucca,1,0,37.68,Lower Vulnerability
+FAM-0098,PER-2026-00098,Pune,Maharashtra,86000.0,4,2,2,44100.0,0,none,daily_wage,semi_pucca,1,1,66.6,High Vulnerability
+FAM-0099,PER-2026-00099,Varanasi,Uttar Pradesh,97000.0,5,3,1,66000.0,1,severe,informal,homeless,0,1,81.27,Very High Vulnerability
+FAM-0100,PER-2026-00100,Central Delhi,Delhi,142000.0,6,0,0,15500.0,1,mild,informal,homeless,1,1,51.73,Moderate Vulnerability
+FAM-0101,PER-2026-00101,Pune,Maharashtra,140000.0,7,1,1,5000.0,0,none,informal,kutcha,0,1,48.07,Moderate Vulnerability
+FAM-0102,PER-2026-00102,Varanasi,Uttar Pradesh,188000.0,5,2,0,44600.0,0,none,informal,semi_pucca,1,0,54.5,Moderate Vulnerability
+FAM-0103,PER-2026-00103,Central Delhi,Delhi,110000.0,5,4,0,62300.0,0,none,seasonal,kutcha,0,1,73.86,High Vulnerability
+FAM-0104,PER-2026-00104,Pune,Maharashtra,88000.0,4,2,2,8500.0,1,mild,unemployed,semi_pucca,1,1,60.26,High Vulnerability
+FAM-0105,PER-2026-00105,Varanasi,Uttar Pradesh,197000.0,5,3,2,73000.0,0,none,informal,kutcha,1,0,67.82,High Vulnerability
+FAM-0106,PER-2026-00106,Central Delhi,Delhi,46000.0,4,0,0,4900.0,0,none,unemployed,semi_pucca,1,1,49.69,Moderate Vulnerability
+FAM-0107,PER-2026-00107,Pune,Maharashtra,98000.0,6,4,1,70300.0,0,none,informal,pucca_owned,1,1,65.94,High Vulnerability
+FAM-0108,PER-2026-00108,Varanasi,Uttar Pradesh,154000.0,3,0,0,5900.0,0,none,informal,semi_pucca,1,0,35.51,Lower Vulnerability
+FAM-0109,PER-2026-00109,Central Delhi,Delhi,161000.0,6,1,1,46300.0,0,none,informal,pucca_owned,1,1,52.61,Moderate Vulnerability
+FAM-0110,PER-2026-00110,Pune,Maharashtra,169000.0,2,1,1,27300.0,0,none,salaried_low,pucca_rented,1,0,40.21,Moderate Vulnerability
+FAM-0111,PER-2026-00111,Varanasi,Uttar Pradesh,89000.0,4,3,0,4900.0,0,none,unemployed,pucca_rented,1,0,53.17,Moderate Vulnerability
+FAM-0112,PER-2026-00112,Central Delhi,Delhi,302000.0,7,3,2,32600.0,0,none,salaried_stable,pucca_owned,1,0,37.45,Lower Vulnerability
+FAM-0113,PER-2026-00113,Pune,Maharashtra,76000.0,2,1,0,2200.0,0,none,seasonal,kutcha,1,1,47.68,Moderate Vulnerability
+FAM-0114,PER-2026-00114,Varanasi,Uttar Pradesh,265000.0,3,2,1,2000.0,0,none,salaried_low,pucca_rented,1,1,31.34,Lower Vulnerability
+FAM-0115,PER-2026-00115,Central Delhi,Delhi,142000.0,8,7,0,42600.0,0,none,daily_wage,kutcha,0,1,75.29,High Vulnerability
+FAM-0116,PER-2026-00116,Pune,Maharashtra,154000.0,8,2,1,,0,none,seasonal,pucca_owned,1,1,47.82,Moderate Vulnerability
+FAM-0117,PER-2026-00117,Varanasi,Uttar Pradesh,259000.0,4,3,2,10600.0,1,mild,salaried_low,kutcha,1,0,47.97,Moderate Vulnerability
+FAM-0118,PER-2026-00118,Central Delhi,Delhi,62000.0,3,0,0,5900.0,0,none,daily_wage,semi_pucca,1,0,45.64,Moderate Vulnerability
+FAM-0119,PER-2026-00119,Pune,Maharashtra,479000.0,8,7,1,2400.0,1,mild,salaried_stable,semi_pucca,1,0,36.9,Lower Vulnerability
+FAM-0120,PER-2026-00120,Varanasi,Uttar Pradesh,198000.0,3,1,0,1900.0,0,none,informal,semi_pucca,1,1,35.42,Lower Vulnerability
