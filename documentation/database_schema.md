@@ -1,0 +1,23 @@
+# NYAYASETU — Database Schema Documentation
+
+All tables are defined via SQLAlchemy ORM (`backend/app/models/`) with primary keys, foreign keys, indexes, unique constraints, and UTC timestamps.
+
+## Core Entities (16 Required Tables + Config)
+
+1. **`users`** — Authentication identity (`id`, `email`, `password_hash`, `role` [`citizen`/`officer`/`admin`], `is_active`, `reset_token_hash`, `reset_token_expires_at`, `created_at`).
+2. **`citizen_profiles`** — Citizen details (`id`, `user_id` FK unique, `person_id` unique `PER-YYYY-NNNNN`, `full_name`, `date_of_birth`, `phone`, `address`, `district`, `state`, `created_at`).
+3. **`government_employees`** — Officer records (`id`, `user_id` FK unique, `employee_id` unique `EMP-XXX-NNN`, `full_name`, `designation`, `department`, `district`, `state`, `access_level`, `created_at`).
+4. **`families`** — Household socioeconomic profile (`id`, `family_code` unique `FAM-NNN`, `citizen_id` FK, `district`, `state`, `annual_income`, `family_size`, `dependents_count`, `elderly_dependents`, `annual_medical_expenses`, `has_disability`, `disability_severity`, `employment_status`, `housing_condition`, `sanitation_access`, `bank_account_linked`, `documents_verified`, `verification_status`, `notes`, `updated_at`).
+5. **`family_members`** — Individual household members (`id`, `family_id` FK, `name`, `relationship`, `age`, `is_dependent`, `has_disability`, `employment_status`).
+6. **`welfare_schemes`** — Configurable government schemes (`id`, `code` unique, `name`, `description`, `category`, `eligible_districts` JSON, `max_income_limit`, `requires_medical_need`, `min_medical_expense`, `requires_disability`, `min_dependents`, `allowed_housing` JSON, `requires_document_verification`, `min_assistance`, `max_assistance`, `is_active`).
+7. **`applications`** — Scheme applications (`id`, `application_code` unique `APP-NNNNN`, `family_id` FK, `scheme_id` FK, `citizen_id` FK, `requested_amount`, `status`, `eligibility_status`, `eligibility_reasons` JSON, `approved_amount`, `reviewed_by` FK nullable, `decision_reason`, `submitted_at`, `updated_at`).
+8. **`vulnerability_assessments`** — NAYANA output (`id`, `family_id` FK, `total_score`, `category`, `weights_snapshot` JSON, `data_completeness_pct`, `missing_fields` JSON, `explanation_summary`, `explanation_bullets` JSON, `limitations_note`, `cluster_label`, `verification_status`, `assessed_at`).
+9. **`vulnerability_factor_contributions`** — Exact factor breakdown (`id`, `assessment_id` FK, `factor_key`, `factor_label`, `raw_value`, `normalized_score`, `weight`, `weighted_contribution`, `rationale`).
+10. **`district_budgets`** — District-level budget caps (`id`, `district` unique, `fiscal_year`, `total_budget`, `allocated_budget`, `reserved_contingency`, `updated_by` FK nullable, `updated_at`).
+11. **`scheme_budgets`** — Scheme-level budget pools per district (`id`, `district_budget_id` FK, `scheme_id` FK, `available_budget`, `allocated_budget`, `min_assistance`, `max_assistance`, `max_beneficiaries`, `updated_at`). Unique `(district_budget_id, scheme_id)`.
+12. **`optimization_runs`** — Logged classical/quantum/baseline runs (`id`, `run_code` unique, `district`, `scheme_id` FK nullable, `method` [`baseline`/`ortools`/`qaoa`], `is_simulator`, `budget_limit`, `total_allocated`, `remaining_budget`, `budget_utilization_pct`, `objective_value`, `execution_time_ms`, `constraints_valid`, `validation_report` JSON, `fairness_metrics` JSON, `parameters` JSON, `quantum_metadata` JSON, `status`, `created_by` FK, `created_at`).
+13. **`allocation_results`** — Per-application recommended/approved grants (`id`, `run_id` FK, `application_id` FK, `family_id` FK, `vulnerability_score`, `requested_amount`, `recommended_amount`, `raw_quantum_amount`, `was_repaired`, `is_selected`, `final_approved_amount`, `review_status` [`proposed`/`approved`/`modified`/`rejected`], `override_reason`, `reviewed_by` FK nullable, `reviewed_at`).
+14. **`appeal_records`** — Citizen appeals (`id`, `appeal_code` unique `APL-NNNNN`, `application_id` FK, `citizen_id` FK, `reason`, `supporting_details`, `status` [`submitted`/`under_review`/`upheld`/`dismissed`/`reassessment_requested`], `officer_notes`, `resolved_by` FK nullable, `created_at`, `resolved_at`).
+15. **`notifications`** — In-app status alerts (`id`, `user_id` FK, `title`, `message`, `category`, `is_read`, `link`, `created_at`).
+16. **`audit_logs`** — Immutable governance log (`id`, `actor_user_id` FK nullable, `actor_role`, `actor_identifier`, `action`, `entity_type`, `entity_id`, `details` JSON, `created_at`).
+17. **`nayana_config`** — Persisted configurable weights & tier thresholds (`id`, `config_key` unique, `weights` JSON, `thresholds` JSON, `updated_by` FK nullable, `updated_at`).
